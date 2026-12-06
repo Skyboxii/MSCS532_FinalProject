@@ -26,7 +26,7 @@ between neighbours is 48 bytes when nodes are allocated in order and about 24 MB
 |---|---|---|---|
 | Sum, linked list scattered -> in order (1M) | 104.9 ns/elem | 15.4 ns/elem | 6.8x |
 | Sum, linked list scattered -> in order (4M) | 123.6 ns/elem | 15.7 ns/elem | 7.9x |
-| Sum, Python list -> NumPy array (1M) | 11.0 ns/elem | 0.20 ns/elem | 55x |
+| Sum, Python list -> NumPy array (1M) | 11.0 ns/elem | 0.20 ns/elem | 56x |
 | Drift step, AoS structured array -> SoA arrays, both NumPy (1M) | 20.1 ns | 2.36 ns | 8.5x |
 | Drift step, AoS Python objects -> SoA NumPy (1M) | 53.8 ns | 2.36 ns | 22.8x |
 | Gather + sum, random -> sequential (256 MB) | 14.0 ns/elem | 3.6 ns/elem | 3.9x |
