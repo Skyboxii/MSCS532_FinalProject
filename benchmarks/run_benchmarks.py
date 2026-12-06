@@ -9,7 +9,7 @@ Experiments
     matrix      row-wise vs. column-wise traversal of a row-major (C-order) matrix
 
 Usage
-    py benchmarks/run_benchmarks.py            # everything (about 5-8 minutes)
+    py benchmarks/run_benchmarks.py            # everything (about 1 minute)
     py benchmarks/run_benchmarks.py --quick    # small sizes, for a smoke test
     py benchmarks/run_benchmarks.py gather     # one experiment
 
