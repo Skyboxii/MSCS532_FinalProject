@@ -1,0 +1,19 @@
+n,layout,seconds,ns_per_particle
+1000,AoS objects (Python loop),0.000054,54.200
+1000,SoA lists (Python loop),0.000077,76.700
+1000,AoS structured array (NumPy),0.000008,7.900
+1000,SoA arrays (NumPy),0.000003,2.600
+10000,AoS objects (Python loop),0.000548,54.760
+10000,SoA lists (Python loop),0.000779,77.940
+10000,AoS structured array (NumPy),0.000035,3.470
+10000,SoA arrays (NumPy),0.000013,1.280
+100000,AoS objects (Python loop),0.005311,53.111
+100000,SoA lists (Python loop),0.007717,77.170
+100000,AoS structured array (NumPy),0.000852,8.524
+100000,SoA arrays (NumPy),0.000116,1.161
+1000000,AoS objects (Python loop),0.053824,53.824
+1000000,SoA lists (Python loop),0.079064,79.064
+1000000,AoS structured array (NumPy),0.020064,20.064
+1000000,SoA arrays (NumPy),0.002358,2.358
+4000000,AoS structured array (NumPy),0.092531,23.133
+4000000,SoA arrays (NumPy),0.014283,3.571

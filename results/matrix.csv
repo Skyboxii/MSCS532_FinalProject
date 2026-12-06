@@ -1,0 +1,13 @@
+n,order,seconds,ns_per_element
+250,row-wise,0.000219,3.501
+250,column-wise,0.000221,3.541
+500,row-wise,0.000460,1.840
+500,column-wise,0.000505,2.021
+1000,row-wise,0.001122,1.122
+1000,column-wise,0.001416,1.416
+2000,row-wise,0.004211,1.053
+2000,column-wise,0.015420,3.855
+4000,row-wise,0.013040,0.815
+4000,column-wise,0.086795,5.425
+8000,row-wise,0.044616,0.697
+8000,column-wise,0.417769,6.528

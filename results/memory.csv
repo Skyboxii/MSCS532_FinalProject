@@ -1,0 +1,7 @@
+n,container,bytes_per_element
+1000000,linked list (in order),72.0
+1000000,linked list (scattered),72.0
+1000000,list (in order),32.0
+1000000,list (scattered),32.0
+1000000,array('d'),8.0
+1000000,NumPy array,8.0

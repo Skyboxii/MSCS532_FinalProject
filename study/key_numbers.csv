@@ -1,0 +1,21 @@
+item,value,source
+projects studied,23,HPC_Project_List.txt
+performance bugs,186,RQ1.xlsx
+root cause: inefficient coding for target micro-architecture,58,RQ1.xlsx
+of which memory/data locality,36,RQ1.xlsx
+of which intra-thread data locality,32,RQ1.xlsx
+of which cache locality,13,RQ1.xlsx
+fix type: micro-architecture specific optimization,60,RQ2.xlsx
+of which data locality optimization,38,RQ2.xlsx
+of which data structure optimization for data locality,7,RQ2.xlsx
+fix type: use of fast data structure container,7,RQ2.xlsx
+fix type: data structure transformation,3,RQ2.xlsx
+fix type: reorder memory reference (temporal + spatial locality),5,RQ2.xlsx
+fixes with a reported speedup,30,RQ3.xlsx (Improvement reported)
+median reported speedup,1.24,RQ3.xlsx
+reported speedups of 2x or more,7,RQ3.xlsx
+largest reported speedup,200,RQ3.xlsx
+median patch size performance fixes (lines),35,Patch Size.xlsx
+median patch size non-performance fixes (lines),12,Patch Size.xlsx
+median days open performance bugs,637.5,Bug Open Duration.xlsx
+median days open non-performance bugs,576,Bug Open Duration.xlsx

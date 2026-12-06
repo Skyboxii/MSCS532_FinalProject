@@ -1,0 +1,110 @@
+power throttling disabled: True
+[containers]
+  containers n=    1,000 linked list (in order)      17.10 ns/elem  gap=48
+  containers n=    1,000 linked list (scattered)     15.70 ns/elem  gap=52512
+  containers n=    1,000 list (in order)             10.70 ns/elem  gap=3936
+  containers n=    1,000 list (scattered)            11.10 ns/elem  gap=41184
+  containers n=    1,000 array('d')                  13.90 ns/elem  gap=8
+  containers n=    1,000 NumPy array                  0.90 ns/elem  gap=8
+  containers n=   10,000 linked list (in order)      14.83 ns/elem  gap=48
+  containers n=   10,000 linked list (scattered)     15.85 ns/elem  gap=373328
+  containers n=   10,000 list (in order)             10.92 ns/elem  gap=32
+  containers n=   10,000 list (scattered)            10.73 ns/elem  gap=366080
+  containers n=   10,000 array('d')                  13.74 ns/elem  gap=8
+  containers n=   10,000 NumPy array                  0.26 ns/elem  gap=8
+  containers n=  100,000 linked list (in order)      14.37 ns/elem  gap=48
+  containers n=  100,000 linked list (scattered)     22.52 ns/elem  gap=2625088
+  containers n=  100,000 list (in order)             11.05 ns/elem  gap=32
+  containers n=  100,000 list (scattered)            10.93 ns/elem  gap=1583840
+  containers n=  100,000 array('d')                  13.58 ns/elem  gap=8
+  containers n=  100,000 NumPy array                  0.16 ns/elem  gap=8
+  containers n=1,000,000 linked list (in order)      15.36 ns/elem  gap=48
+  containers n=1,000,000 linked list (scattered)    104.88 ns/elem  gap=23810272
+  containers n=1,000,000 list (in order)             11.02 ns/elem  gap=32
+  containers n=1,000,000 list (scattered)            15.86 ns/elem  gap=9789376
+  containers n=1,000,000 array('d')                  14.23 ns/elem  gap=8
+  containers n=1,000,000 NumPy array                  0.20 ns/elem  gap=8
+  containers n=4,000,000 linked list (in order)      15.73 ns/elem  gap=48
+  containers n=4,000,000 linked list (scattered)    123.64 ns/elem  gap=94184368
+  containers n=4,000,000 list (in order)             11.01 ns/elem  gap=32
+  containers n=4,000,000 list (scattered)            25.64 ns/elem  gap=38321632
+  containers n=4,000,000 array('d')                  14.41 ns/elem  gap=8
+  containers n=4,000,000 NumPy array                  0.52 ns/elem  gap=8
+  wrote C:\Users\skyle\OneDrive\Documents\MSCS-532\MSCS532_FinalProject\results\containers.csv
+  (25.4 s)
+[memory]
+  memory linked list (in order)      72.0 B/element
+  memory linked list (scattered)     72.0 B/element
+  memory list (in order)             32.0 B/element
+  memory list (scattered)            32.0 B/element
+  memory array('d')                   8.0 B/element
+  memory NumPy array                  8.0 B/element
+  wrote C:\Users\skyle\OneDrive\Documents\MSCS-532\MSCS532_FinalProject\results\memory.csv
+  (11.2 s)
+[particles]
+  particles n=    1,000 AoS objects (Python loop)         54.20 ns/particle
+  particles n=    1,000 SoA lists (Python loop)           76.70 ns/particle
+  particles n=    1,000 AoS structured array (NumPy)       7.90 ns/particle
+  particles n=    1,000 SoA arrays (NumPy)                 2.60 ns/particle
+  particles n=   10,000 AoS objects (Python loop)         54.76 ns/particle
+  particles n=   10,000 SoA lists (Python loop)           77.94 ns/particle
+  particles n=   10,000 AoS structured array (NumPy)       3.47 ns/particle
+  particles n=   10,000 SoA arrays (NumPy)                 1.28 ns/particle
+  particles n=  100,000 AoS objects (Python loop)         53.11 ns/particle
+  particles n=  100,000 SoA lists (Python loop)           77.17 ns/particle
+  particles n=  100,000 AoS structured array (NumPy)       8.52 ns/particle
+  particles n=  100,000 SoA arrays (NumPy)                 1.16 ns/particle
+  particles n=1,000,000 AoS objects (Python loop)         53.82 ns/particle
+  particles n=1,000,000 SoA lists (Python loop)           79.06 ns/particle
+  particles n=1,000,000 AoS structured array (NumPy)      20.06 ns/particle
+  particles n=1,000,000 SoA arrays (NumPy)                 2.36 ns/particle
+  particles n=4,000,000 AoS structured array (NumPy)      23.13 ns/particle
+  particles n=4,000,000 SoA arrays (NumPy)                 3.57 ns/particle
+  wrote C:\Users\skyle\OneDrive\Documents\MSCS-532\MSCS532_FinalProject\results\particles.csv
+  (8.8 s)
+[gather]
+  gather         32 KB sequential    1.83 ns/elem
+  gather         32 KB random        1.83 ns/elem
+  gather         64 KB sequential    1.62 ns/elem
+  gather         64 KB random        1.61 ns/elem
+  gather        128 KB sequential    1.51 ns/elem
+  gather        128 KB random        1.50 ns/elem
+  gather        256 KB sequential    1.55 ns/elem
+  gather        256 KB random        1.47 ns/elem
+  gather        512 KB sequential    1.66 ns/elem
+  gather        512 KB random        1.54 ns/elem
+  gather      1,024 KB sequential    3.00 ns/elem
+  gather      1,024 KB random        3.18 ns/elem
+  gather      2,048 KB sequential    2.95 ns/elem
+  gather      2,048 KB random        3.69 ns/elem
+  gather      4,096 KB sequential    2.98 ns/elem
+  gather      4,096 KB random        4.14 ns/elem
+  gather      8,192 KB sequential    3.31 ns/elem
+  gather      8,192 KB random        4.76 ns/elem
+  gather     16,384 KB sequential    3.47 ns/elem
+  gather     16,384 KB random        7.41 ns/elem
+  gather     32,768 KB sequential    3.50 ns/elem
+  gather     32,768 KB random       11.04 ns/elem
+  gather     65,536 KB sequential    3.55 ns/elem
+  gather     65,536 KB random       12.62 ns/elem
+  gather    131,072 KB sequential    3.57 ns/elem
+  gather    131,072 KB random       13.35 ns/elem
+  gather    262,144 KB sequential    3.59 ns/elem
+  gather    262,144 KB random       14.02 ns/elem
+  wrote C:\Users\skyle\OneDrive\Documents\MSCS-532\MSCS532_FinalProject\results\gather.csv
+  (10.2 s)
+[matrix]
+  matrix   250x250   row-wise       3.501 ns/elem
+  matrix   250x250   column-wise    3.541 ns/elem
+  matrix   500x500   row-wise       1.840 ns/elem
+  matrix   500x500   column-wise    2.021 ns/elem
+  matrix  1000x1000  row-wise       1.122 ns/elem
+  matrix  1000x1000  column-wise    1.416 ns/elem
+  matrix  2000x2000  row-wise       1.053 ns/elem
+  matrix  2000x2000  column-wise    3.855 ns/elem
+  matrix  4000x4000  row-wise       0.815 ns/elem
+  matrix  4000x4000  column-wise    5.425 ns/elem
+  matrix  8000x8000  row-wise       0.697 ns/elem
+  matrix  8000x8000  column-wise    6.528 ns/elem
+  wrote C:\Users\skyle\OneDrive\Documents\MSCS-532\MSCS532_FinalProject\results\matrix.csv
+  (2.0 s)

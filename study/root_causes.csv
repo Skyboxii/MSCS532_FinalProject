@@ -1,0 +1,11 @@
+root_cause,bugs,percent
+Inefficient algorithm/data structure and implementation,73,39.2
+Inefficient coding for target micro-architecture,58,31.2
+Parallelization overhead/inefficiency,15,8.1
+Inefficient memory management,13,7.0
+Missing parallelism,12,6.5
+Inefficient concurrency control and synchronization,7,3.8
+Unintentional programming logic error,3,1.6
+Unnecessary process communication,2,1.1
+I/O inefficiency,2,1.1
+Inefficiency due to new compiler version,1,0.5

@@ -1,0 +1,11 @@
+fix_type,fixes
+Micro-architecture specific optimization,60
+Domain-specific algorithm/data structure optimization,27
+Enable compiler optimizations,27
+Domain- and architecture-agnostic algorithm/data structure optimization,17
+Balancing parallel load,17
+Memory management,13
+Introduce parallelization,11
+Improved concurrency control,7
+Fix programming error,4
+Faster API call,2
